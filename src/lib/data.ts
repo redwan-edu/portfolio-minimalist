@@ -190,7 +190,7 @@ export const publications: Publication[] = [
     publisher: "Lecture Notes in Networks and Systems · Springer Nature",
     year: "2025",
     status: "Published",
-    doi: "https://doi.org/10.48550/arXiv.2511.11116",
+    doi: "https://doi.org/10.1007/978-3-032-33805-1_8",
   },
   {
     index: "02",
@@ -201,17 +201,7 @@ export const publications: Publication[] = [
     year: "2026",
     status: "Under review",
     doi: "",
-  },
-  {
-    index: "03",
-    title:
-      "Heart Disease Prediction Using Machine Learning with Ensemble Feature Selection and Hybrid Resampling Technique",
-    venue: "ICEFronT: International Conference on Engineering and Frontier Technologies",
-    publisher: "ACM Publications",
-    year: "2026",
-    status: "Under review",
-    doi: "",
-  },
+  }
 ];
 
 export type TimelineEntry = {
